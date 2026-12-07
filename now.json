@@ -1,11 +1,6 @@
 {
   "reading": [
     {
-      "title": "On the Soul and on Memory and Recollection",
-      "by": "Joe Sachs",
-      "url": "https://hardcover.app/books/on-the-soul-and-on-memory-and-recollection"
-    },
-    {
       "title": "氷菓",
       "by": "Honobu Yonezawa",
       "url": "https://hardcover.app/books/2001-14880099-5e67-413c-a299-99986b54e180"
@@ -65,5 +60,5 @@
   "errors": {
     "listening": "HTTP 403 from ws.audioscrobbler.com"
   },
-  "updated": "2026-12-06T20:28:12Z"
+  "updated": "2026-12-07T08:03:21Z"
 }
