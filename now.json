@@ -22,16 +22,16 @@
       "url": "https://myanimelist.net/anime/61323"
     },
     {
+      "title": "Tensei Kizoku, Kantei Skill de Nariagaru 3rd Season",
+      "url": "https://myanimelist.net/anime/60601"
+    },
+    {
       "title": "Seitokai ni mo Ana wa Aru!",
       "url": "https://myanimelist.net/anime/61578"
     },
     {
       "title": "Toaru Anbu no Item",
       "url": "https://myanimelist.net/anime/61014"
-    },
-    {
-      "title": "Romelia Senki",
-      "url": "https://myanimelist.net/anime/59787"
     }
   ],
   "listening": [
@@ -60,5 +60,5 @@
   "errors": {
     "listening": "HTTP 403 from ws.audioscrobbler.com"
   },
-  "updated": "2026-12-07T08:03:21Z"
+  "updated": "2026-12-08T18:18:51Z"
 }
