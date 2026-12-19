@@ -1,11 +1,6 @@
 {
   "reading": [
     {
-      "title": "氷菓",
-      "by": "Honobu Yonezawa",
-      "url": "https://hardcover.app/books/2001-14880099-5e67-413c-a299-99986b54e180"
-    },
-    {
       "title": "The Idiot",
       "by": "Fyodor Dostoevsky",
       "url": "https://hardcover.app/books/the-idiot-1869"
@@ -60,5 +55,5 @@
   "errors": {
     "listening": "HTTP 403 from ws.audioscrobbler.com"
   },
-  "updated": "2026-12-16T21:01:22Z"
+  "updated": "2026-12-19T11:59:35Z"
 }
